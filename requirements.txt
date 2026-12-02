@@ -1,0 +1,6 @@
+flask>=3.0
+scikit-learn==1.6.1   # the version the model was trained with
+joblib>=1.4
+pandas>=2.0
+numpy>=1.26
+gunicorn>=22.0        # production only
